@@ -1,0 +1,53 @@
+/* Design tokens. Change values here; components read only these names. */
+@font-face { font-family: 'League Gothic'; src: url(../assets/fonts/league-gothic.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: 'Manrope'; src: url(../assets/fonts/manrope.woff2) format('woff2'); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: 'Plex Mono'; src: url(../assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Plex Mono'; src: url(../assets/fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2'); font-weight: 500; font-display: swap; }
+
+:root {
+  /* raw palette (working values, not official E-Sam standards) */
+  --ink: #07090c;   --page: #0c0f13;  --paper: #f3f6f5;
+  --forest: #122f25; --forest-deep: #0b2019;
+  --navy: #07194a;  --royal: #16449b;
+  --cyan: #39c6d8;  --green: #69c943;  --gold: #f2a51a;
+
+  /* semantic roles */
+  --text-on-dark: var(--paper);
+  --muted-on-dark: #b9c4c2;
+  --text-on-paper: #111a17;
+  --muted-on-paper: #46554f;
+  --frame: var(--cyan);        /* editorial framing */
+  --energy: var(--green);      /* energy emphasis, dark surfaces only */
+  --light: var(--gold);        /* "the light is on" */
+
+  /* type */
+  --f-display: 'League Gothic', 'Oswald', 'Arial Narrow', sans-serif;
+  --f-read: 'Manrope', system-ui, sans-serif;
+  --f-meta: 'Plex Mono', ui-monospace, monospace;
+  --t-hero: clamp(4.4rem, min(12.4vw, 21svh), 13.5rem);
+  --t-xl: clamp(3.6rem, 9vw, 9.5rem);
+  --t-l: clamp(2.8rem, 6vw, 6rem);
+  --t-m: clamp(2rem, 3.4vw, 3.2rem);
+  --t-lead: clamp(1.2rem, 1.7vw, 1.55rem);
+  --t-body: 1.0rem;
+  --t-meta: .75rem;
+
+  /* space (4px base) */
+  --s-1: .25rem; --s-2: .5rem; --s-3: .75rem; --s-4: 1rem; --s-6: 1.5rem;
+  --s-8: 2rem; --s-12: 3rem; --s-16: 4rem; --s-24: 6rem; --s-32: 8rem;
+  --margin: clamp(1.25rem, 5vw, 5rem);
+  --gutter: clamp(1rem, 2vw, 2rem);
+  --section-y: clamp(4rem, 10vw, 9rem);
+  --max: 90rem;
+  --measure: 34rem;
+
+  /* shape: square edges, hairlines, no card radius */
+  --hair: 1px;
+  --shadow: 0 2rem 4rem rgb(0 0 0 / .32);
+
+  /* motion */
+  --ease: cubic-bezier(.2, .7, .15, 1);
+  --fast: 160ms; --mid: 420ms; --slow: 900ms;
+  --masthead-h: 3.5rem;
+}
+/* Breakpoints (used literally in media queries): 600px, 900px, 1100px */
