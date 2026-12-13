@@ -7,6 +7,6 @@ Static site. No framework, no build step, no runtime dependencies, no third-part
 Deploy by uploading this folder to any static host. The host should support byte-range
 requests (all common ones do) so the video can seek.
 
-After you know the live URL: make `og:image` absolute and add `og:url` and `rel="canonical"` in `index.html`.
+Live at https://e-sam-case-study.vercel.app/ (Vercel, deploys from `main`). If the domain changes, update `og:image`, `og:url` and `rel="canonical"` in `index.html` and `tools/build-html.py`.
 
 See `docs/` for the design system, technical notes, and QA record.
